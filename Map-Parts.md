@@ -1,5 +1,3 @@
-# Map Parts
-
 ### MapStart
 This is the start of the map. When a player joins, presses 'r', or types /r, they are spawned into the centre of the MapStart. The timer will reset when a player is inside this part and under 18 u/s while touching the ground. Make sure to keep this part CanCollide false.
 
